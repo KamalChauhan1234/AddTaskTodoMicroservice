@@ -30,7 +30,7 @@ jobs:
 
       - name: Log in to ACR
         run: |
-          az acr login --name acrdevtodoapp015353
+          az acr login --name $ACR_NAME
 
       - name: Build Docker Image
         run: |
